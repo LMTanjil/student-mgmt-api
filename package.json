@@ -1,7 +1,7 @@
 {
   "name": "student-mgmt-api",
   "version": "1.0.0",
-  "description": "REST API for managing students with JWT authentication. Built with Express.js and MongoDB/Mongoose — includes user registration/login, protected CRUD routes for student records, and bcrypt password hashing.",
+  "description": "REST API for managing students with JWT authentication. Built with Express.js and MongoDB/Mongoose \u2014 includes user registration/login, protected CRUD routes for student records, and bcrypt password hashing.",
   "homepage": "https://github.com/LMTanjil/student-mgmt-api#readme",
   "bugs": {
     "url": "https://github.com/LMTanjil/student-mgmt-api/issues"
@@ -16,7 +16,7 @@
   "main": "server.js",
   "scripts": {
     "test": "echo \"Error: no test specified\" && exit 1",
-    "dev": "nodemon server.js"
+    "dev": "node init && nodemon server.js"
   },
   "dependencies": {
     "bcryptjs": "^3.0.3",
